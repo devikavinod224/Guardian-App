@@ -61,7 +61,7 @@ Guardian is a next-generation parental control application built with Flutter, d
 
 ## 🛠️ Tech Stack & Architecture
 
-This project uses a robust integration of Flutter and Native Android code to achieve system-level control.
+This project uses a robust integration of Flutter and Native Android code to achieve system-level control .
 
 | Feature | Tech Used |
 |---------|-----------|
